@@ -3,7 +3,7 @@
    OBJECT: customer
    ATTRIBUTES: customerId, customerName
    - static methods: totalCusomers
-   - no static methods: createCustomer, customerDictionary (to see if the customer id exists or not)
+   - no static methods: createCustomer, customerDictionary (to check if the customer id exists or not)
 
 **class Sale**
    OBJECT: sale
@@ -13,7 +13,7 @@
 
 **class SKU** 
    OBJECT: sku
-   ATTRIBUTES: skuNumber, price
+   ATTRIBUTES: skuNumber, price (private variables???)
    - static object: SKUdictionary
    - static methods:
    - no static methods:
