@@ -1,7 +1,7 @@
 
 **class Customer**
    - static methods: totalCusomers
-   - no static methods: createCustomer, checkCustomer (to see if the customer id exists or not)
+   - no static methods: createCustomer, customerDictionary (to see if the customer id exists or not)
 
 **class Sale** 
    - static methods: 
@@ -10,6 +10,6 @@
 **class SKU** 
    - static object: SKUdictionary
    - static methods:
-   - no static methods: , CustomerDictionary (this is the same as checkCustomer in Customer class pero yo que se...)
+   - no static methods:
 
 class report doesnt exist because what would be the objects??? the reports?? it doesnt make sense to me...
