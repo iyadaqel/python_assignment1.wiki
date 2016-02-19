@@ -1,13 +1,19 @@
 
-**class Customer**
+**class Customer** 
+   OBJECT: customer
+   ATTRIBUTES: customerId, customerName
    - static methods: totalCusomers
    - no static methods: createCustomer, customerDictionary (to see if the customer id exists or not)
 
-**class Sale** 
+**class Sale**
+   OBJECT: sale
+   ATTRIBUTES: saleSKU, salePayMethod, saleUser
    - static methods: 
    - no static methods: splitSale, payMethod
 
 **class SKU** 
+   OBJECT: sku
+   ATTRIBUTES: skuNumber, price
    - static object: SKUdictionary
    - static methods:
    - no static methods:
