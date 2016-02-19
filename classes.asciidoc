@@ -7,8 +7,9 @@
    - static methods: 
    - no static methods: splitSale, payMethod
 
-**class dictionary** (or something like that...)
-   -static methods:
-   - no static methods: SKUdictionary, CustomerDictionary (this is the same as checkCustomer in Customer class pero yo que se...)
+**class SKU** 
+   - static object: SKUdictionary
+   - static methods:
+   - no static methods: , CustomerDictionary (this is the same as checkCustomer in Customer class pero yo que se...)
 
 class report doesnt exist because what would be the objects??? the reports?? it doesnt make sense to me...
